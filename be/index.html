@@ -117,10 +117,15 @@
           <a class="text-link" href="#video">Паглядзець дэманстрацыю <span class="arrow arrow-down-right" aria-hidden="true"></span></a>
         </div>
         <div class="product-window">
-          <div class="product-tabs" role="tablist" aria-label="Даныя маніторынгу" hidden>
+          <div class="product-tabs" style="flex-wrap: wrap" role="tablist" aria-label="Даныя маніторынгу" hidden>
             <button type="button" id="tab-crops" role="tab" aria-selected="true" aria-controls="panel-crops">Пасевы</button>
             <button type="button" id="tab-soil" role="tab" aria-selected="false" aria-controls="panel-soil" tabindex="-1">Глеба</button>
             <button type="button" id="tab-weather" role="tab" aria-selected="false" aria-controls="panel-weather" tabindex="-1">Надвор’е</button>
+            <button type="button" id="tab-productivity" role="tab" aria-selected="false" aria-controls="panel-productivity" tabindex="-1">Індэкс прадукцыйнасці глеб</button>
+            <button type="button" id="tab-landforms" role="tab" aria-selected="false" aria-controls="panel-landforms" tabindex="-1">Геаметрычныя формы рэльефу</button>
+            <button type="button" id="tab-salinity" role="tab" aria-selected="false" aria-controls="panel-salinity" tabindex="-1">Засоленасць глеб</button>
+            <button type="button" id="tab-parent-material" role="tab" aria-selected="false" aria-controls="panel-parent-material" tabindex="-1">Мацярынскія пароды</button>
+            <button type="button" id="tab-soil-types" role="tab" aria-selected="false" aria-controls="panel-soil-types" tabindex="-1">Тыпы глеб</button>
           </div>
           <div class="product-panel" id="panel-crops" role="tabpanel" aria-labelledby="tab-crops">
             <img src="../assets/agent-crops.webp" width="475" height="262" alt="Карта трох участкаў AgroInn з каляровымі зонамі і значэннямі NDVI" loading="lazy">
@@ -133,6 +138,26 @@
           <div class="product-panel" id="panel-weather" role="tabpanel" aria-labelledby="tab-weather">
             <img src="../assets/agent-weather.webp" width="664" height="279" alt="Прыклад экрана з прагнозам ападкаў і графікам тэмпературы паветра" loading="lazy">
             <div class="product-caption"><h3>Надвор’е і час для палявых работ</h3><p>Прагноз ападкаў і тэмпературы дапамагае выбраць час для сяўбы і іншых палявых работ.</p></div>
+          </div>
+          <div class="product-panel" id="panel-productivity" role="tabpanel" aria-labelledby="tab-productivity">
+            <img src="../assets/productivity.webp" alt="Індэкс прадукцыйнасці глеб" loading="lazy">
+            <div class="product-caption"><h3>Індэкс прадукцыйнасці глеб</h3></div>
+          </div>
+          <div class="product-panel" id="panel-landforms" role="tabpanel" aria-labelledby="tab-landforms">
+            <img src="../assets/landforms.webp" alt="Геаметрычныя формы рэльефу" loading="lazy">
+            <div class="product-caption"><h3>Геаметрычныя формы рэльефу</h3></div>
+          </div>
+          <div class="product-panel" id="panel-salinity" role="tabpanel" aria-labelledby="tab-salinity">
+            <img src="../assets/salinity.webp" alt="Засоленасць глеб" loading="lazy">
+            <div class="product-caption"><h3>Засоленасць глеб</h3></div>
+          </div>
+          <div class="product-panel" id="panel-parent-material" role="tabpanel" aria-labelledby="tab-parent-material">
+            <img src="../assets/parent-material.webp" alt="Мацярынскія пароды" loading="lazy">
+            <div class="product-caption"><h3>Мацярынскія пароды</h3></div>
+          </div>
+          <div class="product-panel" id="panel-soil-types" role="tabpanel" aria-labelledby="tab-soil-types">
+            <img src="../assets/soil-types.webp" alt="Тыпы глеб" loading="lazy">
+            <div class="product-caption"><h3>Тыпы глеб</h3></div>
           </div>
         </div>
       </div>
